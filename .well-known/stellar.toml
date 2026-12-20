@@ -1,1 +1,32 @@
+# Stellar SEP-1 Token Manifest (stellar.toml) for XRGV
+# Hosted permanently at: https://xrgv.pages.dev/.well-known/stellar.toml
+# Standard: https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0001.md
 
+VERSION = "2.0.0"
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+
+ACCOUNTS = [
+  "GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV"
+]
+
+[DOCUMENTATION]
+ORG_NAME = "XRGV"
+ORG_URL = "https://xrgv.pages.dev/"
+ORG_LOGO = "https://xrgv.pages.dev/assets/xrgv-logo.png"
+ORG_DESCRIPTION = "XRGV is a Stellar-based digital token inspired by modern computer chipsets, motherboard architecture, and electronic circuit engineering. Permanently hosted on Cloudflare Pages, with buyers holding full, definitive ownership of their XRGV tokens."
+ORG_KEYBASE = ""
+ORG_TWITTER = ""
+ORG_GITHUB = ""
+
+[[CURRENCIES]]
+code = "XRGV"
+issuer = "GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV"
+status = "live"
+display_decimals = 7
+name = "XRGV"
+desc = "XRGV is a digital asset issued on the Stellar blockchain, featuring semiconductor chipset branding and electronic circuit architecture. Designed for transparent decentralized trading via Stellar's built-in exchange (SDEX) and StellarTerm."
+conditions = "Hosted permanently on Cloudflare Pages (https://xrgv.pages.dev/). Buyers hold full, definitive, and unrestricted ownership of all acquired XRGV tokens directly within their own Stellar wallets."
+image = "https://xrgv.pages.dev/assets/xrgv-logo.png"
+anchor_asset_type = "crypto"
+is_asset_anchored = false
+is_unlimited = false
