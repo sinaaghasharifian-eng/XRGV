@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XRGV — Official Stellar Token | Circuit &amp; Chipset Asset</title>
+  <meta name="description" content="Official website for the XRGV token on the Stellar blockchain. Hosted permanently on Cloudflare Pages at https://xrgv.pages.dev/ with full, definitive buyer ownership." />
+  <meta property="og:title" content="XRGV — Official Stellar Token" />
+  <meta property="og:description" content="XRGV digital token on the Stellar blockchain. Issuer: GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV" />
+  <meta property="og:image" content="https://xrgv.pages.dev/assets/xrgv-logo.png" />
+  <meta property="og:url" content="https://xrgv.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#05080d" />
+  <link rel="icon" type="image/png" href="assets/xrgv-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Motherboard / Circuit Board Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-motherboard"></div>
+    <canvas id="circuit-canvas"></canvas>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- Electric Sparks Cursor Canvas -->
+  <canvas id="spark-canvas" aria-hidden="true"></canvas>
+
+  <div class="site-content">
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand spark-target">
+          <img src="assets/xrgv-logo.png" alt="XRGV Token Logo" width="42" height="42" />
+          <span>XRGV</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#identity" class="spark-target">Token ID</a></li>
+          <li><a href="#stellar" class="spark-target">Stellar Network</a></li>
+          <li><a href="#ownership" class="spark-target">Ownership</a></li>
+          <li><a href=".well-known/stellar.toml" target="_blank" rel="noopener" class="spark-target">stellar.toml</a></li>
+        </ul>
+        <a href="https://stellarterm.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm spark-target">
+          Trade on StellarTerm
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-badge spark-target">
+            <span class="status-dot"></span>
+            <span>Live on Stellar Public Network</span>
+          </div>
+
+          <!-- Circular XRGV Chipset Logo (Click to Zoom) -->
+          <div>
+            <button type="button" class="logo-orb-wrap spark-target" id="logo-zoom-trigger" aria-label="Zoom in on XRGV logo" style="background:none;border:none;">
+              <img src="assets/xrgv-logo.png" alt="XRGV Chipset Circular Logo" class="hero-logo" width="204" height="204" />
+              <span class="zoom-hint">Zoom +</span>
+            </button>
+          </div>
+
+          <h1 class="hero-title">XRGV</h1>
+          <p class="hero-subtitle">
+            A next-generation digital asset on the Stellar blockchain, inspired by precision computer chipsets, motherboard buses, and live electronic circuit architecture.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://stellarterm.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary spark-target">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                <polyline points="16 7 22 7 22 13"></polyline>
+              </svg>
+              Trade XRGV on StellarTerm
+            </a>
+            <button type="button" class="btn btn-secondary spark-target" id="view-toml-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              Inspect stellar.toml
+            </button>
+          </div>
+
+          <div class="trust-pills">
+            <span class="trust-pill spark-target">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Full Definitive Ownership
+            </span>
+            <span class="trust-pill spark-target">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Permanently Hosted on Cloudflare
+            </span>
+            <span class="trust-pill spark-target">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Fast 3–5s Stellar Settlement
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Token Identity & Issuer Public Key Section -->
+      <section class="section" id="identity">
+        <div class="container">
+          <div class="section-header zoom-reveal">
+            <div class="section-eyebrow">Verified On-Chain Manifest</div>
+            <h2 class="section-title">Token Identity &amp; Issuer Details</h2>
+            <p class="section-desc">
+              Always verify the official Stellar issuer public key below before establishing a trustline or trading XRGV on StellarTerm.
+            </p>
+          </div>
+
+          <div class="card issuer-panel zoom-reveal spark-target">
+            <div class="issuer-top">
+              <span class="issuer-label">Official Stellar Issuer Public Key</span>
+              <span class="trust-pill" style="padding:4px 11px;font-size:0.75rem;border-color:rgba(0,255,157,0.4);color:#7effc9;">
+                SEP-1 Ready
+              </span>
+            </div>
+
+            <div class="issuer-key-box spark-target">
+              <code class="issuer-key" id="issuer-key-text">GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV</code>
+              <button type="button" class="btn btn-secondary btn-sm spark-target" id="copy-key-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Key
+              </button>
+            </div>
+
+            <div class="meta-grid">
+              <div class="meta-item spark-target">
+                <div class="meta-item-label">Token Code</div>
+                <div class="meta-item-val">XRGV</div>
+              </div>
+              <div class="meta-item spark-target">
+                <div class="meta-item-label">Official Domain</div>
+                <div class="meta-item-val"><a href="https://xrgv.pages.dev/">xrgv.pages.dev</a></div>
+              </div>
+              <div class="meta-item spark-target">
+                <div class="meta-item-label">Token ID Card (TOML)</div>
+                <div class="meta-item-val"><a href=".well-known/stellar.toml" target="_blank" rel="noopener">/.well-known/stellar.toml</a></div>
+              </div>
+              <div class="meta-item spark-target">
+                <div class="meta-item-label">Exchange Link</div>
+                <div class="meta-item-val"><a href="https://stellarterm.com/" target="_blank" rel="noopener noreferrer">stellarterm.com</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About the Stellar Blockchain -->
+      <section class="section" id="stellar">
+        <div class="container">
+          <div class="section-header zoom-reveal">
+            <div class="section-eyebrow">Network Architecture</div>
+            <h2 class="section-title">About the Stellar Blockchain</h2>
+            <p class="section-desc">
+              Engineered for speed, low fees, and frictionless digital asset transfer across borders.
+            </p>
+          </div>
+
+          <div class="card stellar-banner zoom-reveal spark-target" style="margin-bottom:28px;">
+            <p>
+              <strong>Stellar</strong> is an open-source, decentralized blockchain network built to make moving value as fast and affordable as sending data across the internet. Using the lightweight <strong>Stellar Consensus Protocol (SCP)</strong> rather than energy-intensive mining, transactions typically confirm in <strong>3 to 5 seconds</strong> for a tiny fraction of a cent.
+            </p>
+            <p>
+              Unlike networks that rely exclusively on external smart contracts, Stellar includes a <strong>built-in decentralized exchange (SDEX)</strong> and standardized asset discovery manifests (<code>stellar.toml</code>). That allows wallets and trading platforms like <strong>StellarTerm</strong> to display verified token metadata, issuer public keys, and official logos directly from the asset's domain.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card zoom-reveal spark-target">
+              <div class="card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <h3>Near-Instant Finality</h3>
+              <p>Ledgers close every few seconds, giving XRGV holders rapid peer-to-peer settlement and smooth order-book execution on Stellar's native network.</p>
+            </article>
+
+            <article class="card zoom-reveal spark-target">
+              <div class="card-icon gold">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+              </div>
+              <h3>Hardware-Inspired Design</h3>
+              <p>Built around the precision aesthetic of silicon microprocessors, GPU graphics boards, and multi-layer motherboard signal routing.</p>
+            </article>
+
+            <article class="card zoom-reveal spark-target">
+              <div class="card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>Transparent Manifest</h3>
+              <p>A comprehensive SEP-1 <code>stellar.toml</code> file hosted with full CORS headers lets wallets and exchanges authenticate XRGV automatically.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ownership & Permanent Hosting -->
+      <section class="section" id="ownership">
+        <div class="container">
+          <div class="section-header zoom-reveal">
+            <div class="section-eyebrow">Permanence &amp; Sovereignty</div>
+            <h2 class="section-title">Permanent Hosting &amp; Full Ownership</h2>
+          </div>
+
+          <div class="grid-2">
+            <article class="card zoom-reveal spark-target">
+              <div class="card-icon gold">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </div>
+              <h3>Definitive Buyer Ownership</h3>
+              <p>
+                Every buyer holds <strong>full, definitive ownership</strong> of their XRGV tokens directly inside their own self-custodial Stellar wallet. Tokens are recorded directly on the public Stellar ledger under your keys—not locked inside an intermediary.
+              </p>
+            </article>
+
+            <article class="card zoom-reveal spark-target">
+              <div class="card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </div>
+              <h3>Permanent Cloudflare Hosting</h3>
+              <p>
+                The XRGV website, official chipset logo, and <code>stellar.toml</code> token manifest are permanently configured for global edge delivery on <strong>Cloudflare Pages</strong> at <strong>https://xrgv.pages.dev/</strong>, ensuring reliable, always-on accessibility for wallets and traders worldwide.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Call to Action -->
+      <section class="section">
+        <div class="container">
+          <div class="card cta-band zoom-reveal spark-target">
+            <h2>Ready to Explore XRGV?</h2>
+            <p>
+              Open StellarTerm to add the XRGV trustline using the verified issuer public key and trade directly on the decentralized Stellar network.
+            </p>
+            <a href="https://stellarterm.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary spark-target">
+              Launch StellarTerm Exchange
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>&copy; <span id="year">2026</span> <strong>XRGV</strong> &bull; Deployed at <a href="https://xrgv.pages.dev/" style="color:var(--cyan-soft);text-decoration:none;">xrgv.pages.dev</a></div>
+        <div class="footer-links">
+          <a href="https://stellarterm.com/" target="_blank" rel="noopener noreferrer" class="spark-target">StellarTerm</a>
+          <a href=".well-known/stellar.toml" target="_blank" rel="noopener" class="spark-target">stellar.toml</a>
+          <a href="assets/xrgv-logo.png" target="_blank" rel="noopener" class="spark-target">Token Logo (PNG)</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Logo Zoom Lightbox Modal -->
+  <div class="modal-backdrop" id="logo-modal" role="dialog" aria-modal="true" aria-labelledby="logo-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close spark-target" data-close-modal aria-label="Close">&times;</button>
+      <h3 id="logo-modal-title" style="font-family:var(--font-display);letter-spacing:0.06em;margin-bottom:8px;">XRGV Official Emblem</h3>
+      <div class="modal-logo-stage">
+        <img src="assets/xrgv-logo.png" alt="XRGV Official Circular Logo Full View" />
+        <p class="modal-caption">
+          Circular transparent PNG &bull; 512&times;512 px (1:1) &bull; Chipset &amp; Electronic Board Design
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- stellar.toml Manifest Inspector Modal -->
+  <div class="modal-backdrop" id="toml-modal" role="dialog" aria-modal="true" aria-labelledby="toml-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close spark-target" data-close-modal aria-label="Close">&times;</button>
+      <h3 id="toml-modal-title" style="font-family:var(--font-display);letter-spacing:0.06em;margin-bottom:4px;">.well-known/stellar.toml</h3>
+      <p style="color:var(--text-secondary);font-size:0.86rem;">SEP-1 Token ID Card &amp; Manifest hosted at https://xrgv.pages.dev/.well-known/stellar.toml</p>
+      <pre class="toml-pre" id="toml-preview-code">VERSION = "2.0.0"
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+
+ACCOUNTS = [
+  "GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV"
+]
+
+[DOCUMENTATION]
+ORG_NAME = "XRGV"
+ORG_URL = "https://xrgv.pages.dev/"
+ORG_LOGO = "https://xrgv.pages.dev/assets/xrgv-logo.png"
+ORG_DESCRIPTION = "XRGV is a Stellar-based digital token inspired by modern computer chipsets, motherboard architecture, and electronic circuit engineering. Permanently hosted on Cloudflare Pages, with buyers holding full, definitive ownership of their XRGV tokens."
+
+[[CURRENCIES]]
+code = "XRGV"
+issuer = "GDGUVQ7LWTMBBASDSPYTVQQ4T43CTCLCM3R4O53SJZVNRGVSCTN6XRGV"
+status = "live"
+display_decimals = 7
+name = "XRGV"
+desc = "XRGV is a digital asset issued on the Stellar blockchain, featuring semiconductor chipset branding and electronic circuit architecture."
+conditions = "Hosted permanently on Cloudflare Pages (https://xrgv.pages.dev/). Buyers hold full, definitive, and unrestricted ownership of all acquired XRGV tokens directly within their own Stellar wallets."
+image = "https://xrgv.pages.dev/assets/xrgv-logo.png"
+anchor_asset_type = "crypto"
+is_asset_anchored = false
+is_unlimited = false</pre>
+      <div style="margin-top:16px;display:flex;justify-content:flex-end;">
+        <a href=".well-known/stellar.toml" target="_blank" rel="noopener" class="btn btn-primary btn-sm spark-target">Open Raw File</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

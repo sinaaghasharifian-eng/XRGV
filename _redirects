@@ -1,0 +1,4 @@
+# Cloudflare Pages Redirects for XRGV
+# Preserve direct access to stellar.toml and assets
+/.well-known/stellar.toml  /.well-known/stellar.toml  200
+/stellar.toml              /.well-known/stellar.toml  301
